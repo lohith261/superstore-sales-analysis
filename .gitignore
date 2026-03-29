@@ -1,0 +1,18 @@
+# Python virtual environment — never commit this
+venv/
+
+# macOS system files
+.DS_Store
+**/.DS_Store
+
+# Jupyter checkpoint folders
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python byte-compiled files
+__pycache__/
+*.pyc
+*.pyo
+
+# Root-level duplicate of the CSV (the real copy lives in data/)
+/superstore.csv
